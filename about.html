@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Nida Banu</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            padding: 100px 0;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            margin-right: 1rem;
+        }
+        .section-header::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            background: var(--bg-tertiary);
+        }
+        .skill-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(140px, 200px));
+            gap: 0 10px;
+            padding: 0;
+            margin: 20px 0 0 0;
+            overflow: hidden;
+            list-style: none;
+        }
+        .skill-list li {
+            position: relative;
+            margin-bottom: 10px;
+            padding-left: 20px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        .skill-list li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            line-height: 12px;
+        }
+        .personal-details {
+            background: var(--bg-secondary);
+            padding: 2rem;
+            border-radius: 10px;
+            border: 1px solid rgba(225, 29, 72, 0.1);
+        }
+        .detail-item {
+            margin-bottom: 1.5rem;
+        }
+        .detail-item h4 {
+            color: var(--accent);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.3rem;
+        }
+        .detail-item p {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">NB.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container about-section">
+        <div class="section-header">
+            <h2>About Me</h2>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    I am a dedicated and enthusiastic BCA student with a passion for learning new technologies and improving my skills. I enjoy solving problems and am always eager to take on new challenges.
+                </p>
+                <p style="margin-top: 1rem;">
+                    My journey in technology started with a curiosity for how things work on the web, which led me to pursue my Bachelor's in Computer Applications. Since then, I've been honing my skills in various programming languages and web technologies.
+                </p>
+                
+                <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Here are a few technologies I've been working with:</h3>
+                <ul class="skill-list">
+                    <li>HTML & CSS</li>
+                    <li>C Programming</li>
+                    <li>Python (Basics)</li>
+                    <li>MS Office</li>
+                    <li>Problem Solving</li>
+                    <li>Teamwork</li>
+                </ul>
+
+                <h3 style="margin-top: 2rem; margin-bottom: 1rem;">Strengths</h3>
+                <ul class="skill-list">
+                    <li>Quick Learner</li>
+                    <li>Positive Attitude</li>
+                    <li>Hard Working</li>
+                    <li>Time Management</li>
+                </ul>
+            </div>
+            
+            <div class="personal-details">
+                <h3 style="margin-bottom: 1.5rem;">Personal Details</h3>
+                <div class="detail-item">
+                    <h4>Location</h4>
+                    <p>Turuvekere, Karnataka</p>
+                </div>
+                <div class="detail-item">
+                    <h4>Email</h4>
+                    <p>banunida236@gmail.com</p>
+                </div>
+                <div class="detail-item">
+                    <h4>Phone</h4>
+                    <p>8123073089</p>
+                </div>
+                <div class="detail-item">
+                    <h4>Nationality</h4>
+                    <p>Indian</p>
+                </div>
+                <div class="detail-item">
+                    <h4>Gender</h4>
+                    <p>Female</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="footer-text">&copy; 2024 Nida Banu. Built with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

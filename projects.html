@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Nida Banu</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .projects-section {
+            padding: 100px 0;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            margin-right: 1rem;
+        }
+        .section-header::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            background: var(--bg-tertiary);
+        }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .project-card {
+            background: var(--bg-secondary);
+            padding: 2rem;
+            border-radius: 10px;
+            transition: var(--transition);
+            border: 1px solid rgba(225, 29, 72, 0.05);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+        }
+        .project-icon {
+            color: var(--accent);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .project-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        .project-desc {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+        .project-tech {
+            display: flex;
+            gap: 1rem;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        .project-tech span {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">NB.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container projects-section">
+        <div class="section-header">
+            <h2>Projects / Learning</h2>
+        </div>
+        
+        <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-icon">📂</div>
+                <h3 class="project-title">Student Information System</h3>
+                <p class="project-desc">
+                    A simple project designed to manage student details efficiently. Developed as a mini-project focusing on data management and structured programming.
+                </p>
+                <div class="project-tech">
+                    <span>C Programming</span>
+                    <span>Mini Project</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3 class="project-title">Personal Portfolio (Web)</h3>
+                <p class="project-desc">
+                    A basic personal portfolio website created to showcase my profile, skills, and projects. Focused on clean design and responsive layout.
+                </p>
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Web Design</span>
+                </div>
+            </div>
+
+            <!-- Placeholder for future projects -->
+            <div class="project-card" style="opacity: 0.5; border-style: dashed;">
+                <div class="project-icon">🚀</div>
+                <h3 class="project-title">New Project Coming Soon</h3>
+                <p class="project-desc">
+                    I'm constantly learning new things. Check back soon for more exciting projects!
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="footer-text">&copy; 2024 Nida Banu. Built with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

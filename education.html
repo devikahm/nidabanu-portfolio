@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Nida Banu</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .education-section {
+            padding: 100px 0;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            margin-right: 1rem;
+        }
+        .section-header::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            background: var(--bg-tertiary);
+        }
+        .edu-timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .edu-item {
+            padding: 2rem;
+            background: var(--bg-secondary);
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--accent);
+            transition: var(--transition);
+        }
+        .edu-item:hover {
+            transform: translateX(10px);
+            background: var(--bg-tertiary);
+        }
+        .edu-date {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .edu-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .edu-org {
+            color: var(--text-secondary);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        .edu-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 1rem;
+        }
+        .edu-detail-label {
+            color: var(--text-secondary);
+        }
+        .edu-detail-value {
+            color: var(--white);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">NB.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html" class="active">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container education-section">
+        <div class="section-header">
+            <h2>Education History</h2>
+        </div>
+        
+        <div class="edu-timeline">
+            <!-- BCA -->
+            <div class="edu-item">
+                <div class="edu-date">Present</div>
+                <h3 class="edu-title">Bachelor of Computer Applications (BCA)</h3>
+                <p class="edu-org">GFGC Tiptur | UUCMS Board</p>
+                <div class="edu-details">
+                    <div>
+                        <span class="edu-detail-label">Status:</span>
+                        <span class="edu-detail-value">Currently Studying</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PUC -->
+            <div class="edu-item">
+                <div class="edu-date">Completed</div>
+                <h3 class="edu-title">Pre-University Course (PUC)</h3>
+                <p class="edu-org">Department of Pre University Education, Karnataka</p>
+                <div class="edu-details">
+                    <div>
+                        <span class="edu-detail-label">Qualification:</span>
+                        <span class="edu-detail-value">PUC</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SSLC -->
+            <div class="edu-item">
+                <div class="edu-date">Completed</div>
+                <h3 class="edu-title">Secondary School Leaving Certificate (SSLC)</h3>
+                <p class="edu-org">Karnataka Secondary Education</p>
+                <div class="edu-details">
+                    <div>
+                        <span class="edu-detail-label">Qualification:</span>
+                        <span class="edu-detail-value">SSLC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="footer-text">&copy; 2024 Nida Banu. Built with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

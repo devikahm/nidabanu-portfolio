@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nida Banu</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-section {
+            padding: 100px 0;
+            text-align: center;
+        }
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+        .section-header h2 {
+            font-size: 2rem;
+            margin: 0 1rem;
+        }
+        .section-header::before, .section-header::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            background: var(--bg-tertiary);
+        }
+        .contact-card {
+            background: var(--bg-secondary);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(225, 29, 72, 0.1);
+        }
+        .contact-info {
+            margin-top: 2rem;
+        }
+        .contact-item {
+            margin-bottom: 2rem;
+        }
+        .contact-item h3 {
+            color: var(--accent);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+        .contact-item a {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--white);
+        }
+        .contact-item a:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">NB.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container contact-section">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+            </div>
+            
+            <div class="contact-card">
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                    Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                </p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email Me</h3>
+                        <a href="mailto:banunida236@gmail.com">banunida236@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>Call Me</h3>
+                        <a href="tel:8123073089">8123073089</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p style="font-size: 1.2rem; color: var(--white);">Turuvekere, Karnataka, India</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <a href="mailto:banunida236@gmail.com" class="btn btn-filled">Say Hello</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="footer-text">&copy; 2024 Nida Banu. Built with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
